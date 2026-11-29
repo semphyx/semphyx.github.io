@@ -1,7 +1,7 @@
 # ブログ執筆環境のセットアップ(Windows)
 
 新しい PC で、このサイトを編集・プレビューできるようにする手順です(2026-11-29 に Windows 11 で構築)。
-記事の書き方は [README.md](README.md) を参照してください。コマンドは PowerShell で実行します。
+記事などの追加方法は [ADDING.md](ADDING.md)、書式は [README.md](README.md) を参照してください。コマンドは PowerShell で実行します。
 
 ## 必要なもの
 

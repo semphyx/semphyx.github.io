@@ -20,6 +20,8 @@
 
 ## ノートの書き方
 
+ノート・講義・ツールなどを増やす手順は [ADDING.md](ADDING.md) にまとめています。
+
 ```bash
 hugo new notes/math/fourier-series.md
 ```
