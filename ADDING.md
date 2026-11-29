@@ -67,6 +67,23 @@ content/notes/math/fourier-series/square-wave.png
 [データをダウンロード](data.csv)
 ```
 
+### グラフを画面で直す
+
+Python のスクリプトで描いた図は、操作画面で軸の範囲、軸の名前、凡例の位置、線の太さなどを直せます
+(Python と numpy、matplotlib が必要です)。リポジトリのフォルダで実行します。
+
+```powershell
+python tools/figedit.py content/notes/numerical/pico2-heat-diffusion/analyze_heat.py
+```
+
+- 値を書き換えると、少し待つか Enter キーで図が描き直されます。見えている図が保存される図です。
+- 「保存」(`Ctrl+S`)で、`figures/` の PNG と設定 `figures/settings.json` を書き換えます。ページのプレビューは再読み込みで反映されます。
+- 次に `analyze_heat.py` を実行しても、保存した設定が使われます。両方のファイルをコミットします。
+- 図の体裁は、色覚の違いがあっても区別できる配色、線種か記号の併用、四辺の枠、内向きの目盛り、図の中の文字は英語、にしています。
+
+新しい図のスクリプトをこの画面で使うには、`DEFAULTS`、`load_settings()`、`draw()`、`save()`、`SETTINGS` を用意します
+([analyze_heat.py](content/notes/numerical/pico2-heat-diffusion/analyze_heat.py) が例)。
+
 ### 他のページへのリンク
 
 `/staging/` でも正しく動くように、`relref` で書きます。
