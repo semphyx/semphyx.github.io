@@ -78,6 +78,8 @@ content/tools/pn-junction/tool.js    ← 計算の処理
 
 ## ローカルで確認
 
+Hugo の導入などの環境づくりは [SETUP.md](SETUP.md) を参照してください。
+
 ```bash
 hugo server
 ```
