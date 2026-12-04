@@ -376,6 +376,7 @@ article .page-head + .note-body, .note-body .toc + .prose { margin-top: 36px; }
 .start-link { margin: 20px 0 0; }
 .button-link { display: inline-block; padding: 6px 16px; border: 1px solid var(--accent); border-radius: 2px; color: var(--accent-text); font-weight: 700; background: none; transition: background-color .15s; }
 .button-link:hover { background-color: var(--tint); }
+.lecture-tree > .tree { padding-left: 14px; }  /* 講義名を見出し「講義ノート」より一段下げる */
 .chapter-tree .tree-item a { font-size: .9rem; line-height: 1.5; padding-top: 5px; padding-bottom: 5px; }
 .chapter-tree-no { flex: none; width: 1.6em; color: var(--side-text); opacity: .9; font-variant-numeric: tabular-nums; }
 

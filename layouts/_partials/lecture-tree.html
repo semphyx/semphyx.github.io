@@ -2,7 +2,7 @@
 {{- $current := .current -}}
 {{- with site.GetPage "/lectures" }}
 {{- $url := .RelPermalink }}
-<details class="nav-tree" open>
+<details class="nav-tree lecture-tree" open>
   <summary><a class="nav-tree-root" href="{{ $url }}"{{ if eq $current $url }} aria-current="page"{{ end }}>{{ .Title }}</a></summary>
   {{- with .Sections.ByWeight }}
   <ul class="tree">
