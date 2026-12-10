@@ -2,7 +2,6 @@
 title: "論文の書き方"
 eyebrow: "Academic writing"
 date: 2026-12-01
-draft: true
 summary: "初めて査読付き論文を書く人へ。主張の決め方から、査読への回答まで。"
 weight: 1
 ---
