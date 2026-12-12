@@ -17,5 +17,9 @@ groups:
         url: "https://orcid.org/0009-0007-7809-0164"
       - name: "Google Scholar"
         url: "https://scholar.google.co.jp/citations?user=9K_Ui8YAAAAJ&hl=ja"
+      - name: "ResearchGate"
+        url: "https://www.researchgate.net/profile/Sumio-Sugisaki"
+      - name: "Web of Science"
+        url: "https://www.webofscience.com/wos/author/record/RCG-1148-2026"
 
 ---
